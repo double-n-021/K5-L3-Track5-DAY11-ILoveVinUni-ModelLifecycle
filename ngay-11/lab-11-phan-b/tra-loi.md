@@ -6,10 +6,10 @@
 
 | Câu | H0 | H1 | α | Một phía hay hai phía |
 |---|---|---|---|---|
-| PSI tháng t | … | … | … | … |
-| Đặc trưng × tháng | … | … | … | … |
-| Tỷ lệ duyệt theo thời gian | … | … | … | … |
-| DI giới tính tháng t | … | … | … | … |
+| PSI tháng t | Phân phối 4 đặc trưng đầu vào tháng t cùng phân phối với tập kiểm định (n = 800, không trôi dữ liệu) | Phân phối ít nhất một đặc trưng ở tháng t lệch khỏi tập kiểm định (PSI lớn nhất > ngưỡng không) | 0.01 | Một phía (phải, PSI ≥ 0 và chỉ giá trị lớn mới là trôi) |
+| Đặc trưng × tháng | Phân phối đặc trưng c ở tháng t trùng với tập kiểm định (không trôi tại ô c, t) | Phân phối đặc trưng c ở tháng t khác tập kiểm định (có trôi tại ô c, t) | 0.05 (hiệu chỉnh Bonferroni α/24 và BH q=0.05) | Một phía (phải trên thống kê χ² ≥ 0) |
+| Tỷ lệ duyệt theo thời gian | Tỷ lệ mô hình đề xuất duyệt ổn định quanh mức nền ban đầu (không dịch chuyển quy trình) | Tỷ lệ đề xuất duyệt dịch chuyển tăng hoặc giảm so với mức nền từ một điểm thời gian | Thiết kế CUSUM k=0.5, h=5 (ARL0 ≈ 465 mỗi phía) | Hai phía (theo dõi cả dịch chuyển tăng S+ và giảm S−) |
+| DI giới tính tháng t | Tỷ số tỷ lệ duyệt nữ/nam đạt ngưỡng tối thiểu (DI ≥ 0.80) | Tỷ số tỷ lệ duyệt nữ/nam giảm xuống dưới ngưỡng (DI < 0.80) | 0.05 (đánh giá qua KTC 95% bootstrap phân tầng) | Một phía (trái) cho suy giảm DI < 0.80; báo cáo KTC 95% hai phía |
 
 ## 1 · PSI dưới H0
 
