@@ -1,0 +1,3 @@
+# Keep the signed artifacts byte-for-byte identical across checkouts.
+/du-lieu/driverfast-v2.txt text eol=lf
+/ket-qua/v2-mo-hinh.json text eol=lf
