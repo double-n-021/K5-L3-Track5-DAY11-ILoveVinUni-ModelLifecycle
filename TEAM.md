@@ -41,9 +41,9 @@ Làm tuần tự theo từng giai đoạn; **không** nộp dồn hoặc bỏ qu
 
 | Giai đoạn | Nhánh Git (Branch) | Trạng thái | Hạng mục & Tệp đầu ra | Phụ trách chính (`R`) | Hỗ trợ / Chạy lệnh | Đọc chéo & Kiểm duyệt | Tiêu chí hoàn thành |
 |---|---|---|---|---|---|---|---|
-| **Giai đoạn 1** · Chu trình 1: Cổng phê duyệt | `feat/phase1-mem-a-cycle1-approval-gates` | Chờ kiểm duyệt (PR) | `ngay-11/cong-phe-duyet.csv` (`G1–G5`, tách người xây/kiểm định/duyệt) | `double-n-021` (Mem A) | `AnK17-UIT` (Mem C) | `rollingthunder02` (Mem B) | `py scripts/kiem_cong.py` đạt 0 lỗi, 0 cảnh báo |
-| **Giai đoạn 2** · Chu trình 2: Tái hiện quyết định | `feat/phase2-mem-b-cycle2-reconstruct` | Chờ giai đoạn trước | `ngay-11/tai-hien.csv` (`V1–V8` tái hiện hồ sơ lịch sử) | `rollingthunder02` (Mem B) | `thbao4545` (Mem D) | `AnK17-UIT` (Mem C) | `py scripts/kiem_tai_hien.py` đạt 0 lỗi, 0 cảnh báo |
-| **Giai đoạn 3** · Chu trình 3: Ngưỡng giám sát | `feat/phase3-mem-c-cycle3-thresholds` | Chờ giai đoạn trước | `ngay-11/nguong.csv` (`3` chỉ số ban đầu + dòng thứ `4` ở Lab 11) | `AnK17-UIT` (Mem C) | `double-n-021` (Mem A) | `thbao4545` (Mem D) | `py scripts/kiem_nguong.py` đạt 0 lỗi, 0 cảnh báo |
+| **Giai đoạn 1** · Chu trình 1: Cổng phê duyệt | `feat/phase1-mem-a-cycle1-approval-gates` | Đã hoàn thành (PR #6) | `ngay-11/cong-phe-duyet.csv` (`G1–G5`, tách người xây/kiểm định/duyệt) | `double-n-021` (Mem A) | `AnK17-UIT` (Mem C) | `rollingthunder02` (Mem B) | `py scripts/kiem_cong.py` đạt 0 lỗi, 0 cảnh báo |
+| **Giai đoạn 2** · Chu trình 2: Tái hiện quyết định | `feat/phase2-mem-b-cycle2-reconstruct` | Đã hoàn thành (PR #7) | `ngay-11/tai-hien.csv` (`V1–V8` tái hiện hồ sơ lịch sử) | `rollingthunder02` (Mem B) | `thbao4545` (Mem D) | `AnK17-UIT` (Mem C) | `py scripts/kiem_tai_hien.py` đạt 0 lỗi, 0 cảnh báo |
+| **Giai đoạn 3** · Chu trình 3: Ngưỡng giám sát | `feat/phase3-mem-c-cycle3-thresholds` | Chờ kiểm duyệt (PR #1) | `ngay-11/nguong.csv` (`3` chỉ số ban đầu + dòng thứ `4` ở Lab 11) | `AnK17-UIT` (Mem C) | `double-n-021` (Mem A) | `thbao4545` (Mem D) | `py scripts/kiem_nguong.py` đạt 0 lỗi, 0 cảnh báo |
 | **Giai đoạn 4** · Lab 11 Phần A (Bước 1–3) | `feat/phase4-part-a-registry-monitoring` | Chờ giai đoạn trước | Huấn luyện `v2`, `ket-qua/so-mo-hinh.json`, `theo_doi.py` & `ap_nguong.py`, `ngay-11/nhat-ky-giam-sat.csv` | `double-n-021` (Mem A), `AnK17-UIT` (Mem C) | `rollingthunder02` (Mem B) | `thbao4545` (Mem D) | Khớp `ket-qua/`; `T4` & `T6` mức `DUNG` |
 | **Giai đoạn 5** · Lab 11 Phần A (Bước 4–6) & Ca thật | `feat/phase5-part-a-t6-audit-cases` | Chờ giai đoạn trước | Truy vết `tai_hien.py` (`T6`, `84` ca `0.58`), giám sát `TRONG_VONG`, Mục 6 ca thật (`ngay-11/bao-cao-vong-doi.md`, `lab-11.md`) | `rollingthunder02` (Mem B), `double-n-021` (Mem A) | `thbao4545` (Mem D) | `AnK17-UIT` (Mem C) | `py scripts/kiem_vong_doi.py` & `py -m labkit` đạt |
 | **Giai đoạn 6** · Lab 11 Phần B (Kiểm định) | `feat/phase6-part-b-hypothesis-testing` | Chờ giai đoạn trước | Commit riêng Mục 0 trước khi chạy `kiem_dinh.py`; Mục 1–8 `ngay-11/lab-11-phan-b/tra-loi.md` + `ket-qua/phan-b-*.md` | `rollingthunder02` (Mem B), `AnK17-UIT` (Mem C) | `double-n-021` (Mem A) | `thbao4545` (Mem D) | Commit Mục 0 trước kết quả; `py -m labkit --phan-b` đạt |
@@ -66,8 +66,8 @@ Mỗi thành viên tự điền mục dưới đây ngay sau khi hoàn thành gi
 
 ### @AnK17-UIT (Mem C)
 
-- Việc đã làm: (Chờ cập nhật khi hoàn thành Giai đoạn 3)
-- Điều học được: (Chờ cập nhật khi hoàn thành Giai đoạn 3)
+- Việc đã làm: Rà soát và hoàn thiện bộ 4 ngưỡng giám sát (`PSI_DAU_VAO`, `TY_LE_KHOP`, `DI_GIOI_TINH`, `LECH_TY_LE_DUYET`) cùng người có quyền dừng (`CHU_HT`, `RR_AI`, `UB_AI`) và SLA hành động `24 giờ` trong `ngay-11/nguong.csv` trên nhánh `feat/phase3-mem-c-cycle3-thresholds` (kiểm định `scripts/kiem_nguong.py --du` đạt `0` lỗi).
+- Điều học được: Một ngưỡng giám sát chỉ có hiệu lực vận hành khi gắn chặt ba yếu tố: giá trị đo đúng chiều, chức danh nghiệp vụ/tuyến 2 có thẩm quyền dừng mô hình, và hành động điều tra nguyên nhân gốc rõ ràng trong thời hạn cụ thể.
 
 ### @thbao4545 (BeBoBiBa · Mem D)
 
