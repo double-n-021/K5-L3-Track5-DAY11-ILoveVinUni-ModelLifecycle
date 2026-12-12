@@ -43,8 +43,8 @@ Làm tuần tự theo từng giai đoạn; **không** nộp dồn hoặc bỏ qu
 |---|---|---|---|---|---|---|---|
 | **Giai đoạn 1** · Chu trình 1: Cổng phê duyệt | `feat/phase1-mem-a-cycle1-approval-gates` | Đã hoàn thành (PR #6) | `ngay-11/cong-phe-duyet.csv` (`G1–G5`, tách người xây/kiểm định/duyệt) | `double-n-021` (Mem A) | `AnK17-UIT` (Mem C) | `rollingthunder02` (Mem B) | `py scripts/kiem_cong.py` đạt 0 lỗi, 0 cảnh báo |
 | **Giai đoạn 2** · Chu trình 2: Tái hiện quyết định | `feat/phase2-mem-b-cycle2-reconstruct` | Đã hoàn thành (PR #7) | `ngay-11/tai-hien.csv` (`V1–V8` tái hiện hồ sơ lịch sử) | `rollingthunder02` (Mem B) | `thbao4545` (Mem D) | `AnK17-UIT` (Mem C) | `py scripts/kiem_tai_hien.py` đạt 0 lỗi, 0 cảnh báo |
-| **Giai đoạn 3** · Chu trình 3: Ngưỡng giám sát | `feat/phase3-mem-c-cycle3-thresholds` | Chờ kiểm duyệt (PR #1) | `ngay-11/nguong.csv` (`3` chỉ số ban đầu + dòng thứ `4` ở Lab 11) | `AnK17-UIT` (Mem C) | `double-n-021` (Mem A) | `thbao4545` (Mem D) | `py scripts/kiem_nguong.py` đạt 0 lỗi, 0 cảnh báo |
-| **Giai đoạn 4** · Lab 11 Phần A (Bước 1–3) | `feat/phase4-part-a-registry-monitoring` | Chờ giai đoạn trước | Huấn luyện `v2`, `ket-qua/so-mo-hinh.json`, `theo_doi.py` & `ap_nguong.py`, `ngay-11/nhat-ky-giam-sat.csv` | `double-n-021` (Mem A), `AnK17-UIT` (Mem C) | `rollingthunder02` (Mem B) | `thbao4545` (Mem D) | Khớp `ket-qua/`; `T4` & `T6` mức `DUNG` |
+| **Giai đoạn 3** · Chu trình 3: Ngưỡng giám sát | `feat/phase3-mem-c-cycle3-thresholds` | Đã hoàn thành (PR #1) | `ngay-11/nguong.csv` (`3` chỉ số ban đầu + dòng thứ `4` ở Lab 11) | `AnK17-UIT` (Mem C) | `double-n-021` (Mem A) | `thbao4545` (Mem D) | `py scripts/kiem_nguong.py` đạt 0 lỗi, 0 cảnh báo |
+| **Giai đoạn 4** · Lab 11 Phần A (Bước 1–3) | `feat/phase4-part-a-registry-monitoring` | Chờ kiểm duyệt (PR #4) | Huấn luyện `v2`, `ket-qua/so-mo-hinh.json`, `theo_doi.py` & `ap_nguong.py`, `ngay-11/nhat-ky-giam-sat.csv` | `double-n-021` (Mem A), `AnK17-UIT` (Mem C) | `rollingthunder02` (Mem B) | `thbao4545` (Mem D) | Khớp `ket-qua/`; `T4` & `T6` mức `DUNG` |
 | **Giai đoạn 5** · Lab 11 Phần A (Bước 4–6) & Ca thật | `feat/phase5-part-a-t6-audit-cases` | Chờ giai đoạn trước | Truy vết `tai_hien.py` (`T6`, `84` ca `0.58`), giám sát `TRONG_VONG`, Mục 6 ca thật (`ngay-11/bao-cao-vong-doi.md`, `lab-11.md`) | `rollingthunder02` (Mem B), `double-n-021` (Mem A) | `thbao4545` (Mem D) | `AnK17-UIT` (Mem C) | `py scripts/kiem_vong_doi.py` & `py -m labkit` đạt |
 | **Giai đoạn 6** · Lab 11 Phần B (Kiểm định) | `feat/phase6-part-b-hypothesis-testing` | Chờ giai đoạn trước | Commit riêng Mục 0 trước khi chạy `kiem_dinh.py`; Mục 1–8 `ngay-11/lab-11-phan-b/tra-loi.md` + `ket-qua/phan-b-*.md` | `rollingthunder02` (Mem B), `AnK17-UIT` (Mem C) | `double-n-021` (Mem A) | `thbao4545` (Mem D) | Commit Mục 0 trước kết quả; `py -m labkit --phan-b` đạt |
 | **Giai đoạn 7** · Lab 11 Phần C (Thưởng, tùy chọn) | `feat/phase7-part-c-advanced-bonus` | Chờ giai đoạn trước | Chạy `nang_cao.py tat-ca`, hoàn thiện `ngay-11/lab-11-phan-c/tra-loi.md` + `ket-qua/phan-c-*.md` | `thbao4545` (Mem D) | `AnK17-UIT` (Mem C) | `double-n-021`, `rollingthunder02` | Số 3 chữ số khớp `ket-qua/`; chữ ký `HỢP LỆ` |
@@ -56,8 +56,8 @@ Mỗi thành viên tự điền mục dưới đây ngay sau khi hoàn thành gi
 
 ### @double-n-021 (Mem A)
 
-- Việc đã làm: Khởi tạo phân công tuần tự tại `TEAM.md` và hoàn thiện 5 cổng phê duyệt `G1–G5` trong `ngay-11/cong-phe-duyet.csv` trên nhánh `feat/phase1-mem-a-cycle1-approval-gates` (Chu trình 1).
-- Điều học được: Phê duyệt chỉ có ý nghĩa khi tách rạch ròi người xây (`NHOM_PT`), người kiểm định độc lập (`KD` ở `G3`), người phê duyệt triển khai gắn ngưỡng giám sát (`UB_AI` + `EV-GS` ở `G4`) và có rà soát định kỳ (`G5`).
+- Việc đã làm: Hoàn thiện 5 cổng `G1–G5` (`ngay-11/cong-phe-duyet.csv`) ở Giai đoạn 1; huấn luyện DriverFast `2.0` (`2d8267ed`), đăng ký sổ `ket-qua/so-mo-hinh.json` (giữ nguyên lần nhảy cóc bị `TU_CHOI` rồi duyệt qua `RR_AI` → `UB_AI`) và chạy giám sát 6 tháng (`theo_doi.py`, `ap_nguong.py`) ở Giai đoạn 4.
+- Điều học được: Phê duyệt chỉ có ý nghĩa khi tách rạch ròi người xây (`NHOM_PT`), kiểm định độc lập (`KD`) và phê duyệt triển khai (`UB_AI`), đồng thời mọi lần bị từ chối phải giữ nguyên trong sổ đăng ký để làm dấu vết kiểm toán.
 
 ### @rollingthunder02 (Mem B)
 
@@ -66,8 +66,8 @@ Mỗi thành viên tự điền mục dưới đây ngay sau khi hoàn thành gi
 
 ### @AnK17-UIT (Mem C)
 
-- Việc đã làm: Rà soát và hoàn thiện bộ 4 ngưỡng giám sát (`PSI_DAU_VAO`, `TY_LE_KHOP`, `DI_GIOI_TINH`, `LECH_TY_LE_DUYET`) cùng người có quyền dừng (`CHU_HT`, `RR_AI`, `UB_AI`) và SLA hành động `24 giờ` trong `ngay-11/nguong.csv` trên nhánh `feat/phase3-mem-c-cycle3-thresholds` (kiểm định `scripts/kiem_nguong.py --du` đạt `0` lỗi).
-- Điều học được: Một ngưỡng giám sát chỉ có hiệu lực vận hành khi gắn chặt ba yếu tố: giá trị đo đúng chiều, chức danh nghiệp vụ/tuyến 2 có thẩm quyền dừng mô hình, và hành động điều tra nguyên nhân gốc rõ ràng trong thời hạn cụ thể.
+- Việc đã làm: Hoàn thiện 4 ngưỡng giám sát (`ngay-11/nguong.csv`) ở Giai đoạn 3; đối chiếu kết quả `ket-qua/canh-bao.md`, chuẩn hóa tiếng Việt có dấu và hoàn thiện nhật ký giám sát 6 tháng (`ngay-11/nhat-ky-giam-sat.csv`) ở Giai đoạn 4.
+- Điều học được: Ngưỡng giám sát phải gắn với chức danh có quyền dừng mô hình và SLA rõ ràng; khi đọc nhật ký 6 tháng phải phân biệt đúng trôi dữ liệu (`T3`), trôi khái niệm do đổi đề (`T4`), trôi công bằng (`T5`) và thay đổi cấu hình không duyệt (`T6`).
 
 ### @thbao4545 (BeBoBiBa · Mem D)
 
