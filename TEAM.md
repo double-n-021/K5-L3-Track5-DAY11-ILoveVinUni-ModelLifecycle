@@ -61,8 +61,8 @@ Mỗi thành viên tự điền mục dưới đây ngay sau khi hoàn thành gi
 
 ### @rollingthunder02 (Mem B)
 
-- Việc đã làm: (Chờ cập nhật khi hoàn thành Giai đoạn 2)
-- Điều học được: (Chờ cập nhật khi hoàn thành Giai đoạn 2)
+- Việc đã làm: Hoàn thiện `ngay-11/tai-hien.csv` (`V1–V8`) trên nhánh `feat/phase2-mem-b-cycle2-reconstruct` để xác định bộ bằng chứng cần thiết tái hiện quyết định lịch sử trong tình huống khiếu nại sau 8 tháng và kiểm định đạt `0` lỗi với `scripts/kiem_tai_hien.py`.
+- Điều học được: Chỉ có mô hình hoặc hồ sơ hiện tại là không thể tái hiện quyết định quá khứ; bắt buộc phải lưu đồng thời phiên bản/mã băm mô hình, đầu vào lúc chấm, code tính đặc trưng, ngưỡng có hiệu lực và bản ghi người ra quyết định cuối.
 
 ### @AnK17-UIT (Mem C)
 
