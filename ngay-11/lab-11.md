@@ -10,6 +10,7 @@
 
 ## Nguồn đã kiểm lại
 
+- Capstone đối chiếu quyền duyệt và dừng theo vai trò, đối chiếu ngưỡng cảnh báo và dừng theo bảng của nhóm, và lấy mốc tỷ lệ duyệt 0.5496 từ hồ sơ kiểm định v2. [Vai trò](../du-lieu/vai-tro.csv) · [Ngưỡng](nguong.csv) · [Hồ sơ v2](../ket-qua/v2-mo-hinh.json)
 - SEC, Administrative Proceeding File No. 3-15570, *In the Matter of Knight Capital Americas LLC* (16/10/2013): xác nhận tổn thất giao dịch ngày 1/8/2012 trên 460 triệu USD, tiền phạt 12 triệu USD và **`97` email cảnh báo tự động** (*BNET rejects / Power Peg disabled*) gửi trước giờ mở cửa 9:30 a.m. ET (https://www.sec.gov/litigation/admin/2013/34-70694.pdf).
 - New York State Department of Financial Services (NYDFS), *Report on Apple Card Investigation* (23/03/2021): xác nhận NYDFS phân tích dữ liệu của khoảng **`400,000` hồ sơ đăng ký tại bang New York** và không tìm thấy bằng chứng vi phạm luật cho vay công bằng (`KHONG_VI_PHAM`), nhưng ghi nhận thiếu sót về minh bạch và giải thích cho khách hàng (https://www.dfs.ny.gov/system/files/documents/2021/03/rpt_202103_apple_card_investigation.pdf).
 - Board of Governors of the Federal Reserve System & OCC, *SR 11-7: Guidance on Model Risk Management* (04/04/2011): xác nhận ba thành phần thẩm định gồm *Evaluation of Conceptual Soundness*, *Ongoing Monitoring*, và *Outcomes Analysis* (https://www.federalreserve.gov/supervisionreg/srletters/sr1107.htm).
